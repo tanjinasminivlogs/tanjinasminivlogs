@@ -7,8 +7,6 @@ I build fast, mobile-friendly business and eCommerce websites with WordPress, El
 🌐 Portfolio: [tanjinaakter.com](https://tanjinaakter.com)  
 🛍️ My own gadget store: [GAVIO](https://gavio.tanjinaakter.com)  
 💼 Upwork: [Tanjina A.](https://www.upwork.com/freelancers/~01509067b026c111f5)  
-🔗 LinkedIn: [linkedin.com/in/tanjina-akter-web-developer](https://www.linkedin.com/in/tanjina-akter-web-developer)  
-📧 Email: tanjinacoder@gmail.com
 
 ---
 
